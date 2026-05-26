@@ -1,0 +1,6 @@
+version: "0.1.2"
+license: "MIT"
+description: hand detect model.
+dependencies: 
+  espressif/esp-dl:
+    version: "~3.3.0"

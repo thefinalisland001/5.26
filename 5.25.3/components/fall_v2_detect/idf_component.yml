@@ -1,0 +1,6 @@
+version: "0.1.1"
+license: "MIT"
+description: fall_v2 detect model.
+dependencies: 
+  espressif/esp-dl:
+    version: "^3.1.3"
